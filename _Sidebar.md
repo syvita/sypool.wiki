@@ -5,6 +5,6 @@
   - Use the Stacks Explorer
 
 - Technical
-  - Sypool Engine
+  - [Sypool Engine](https://github.com/syvita/sypool/wiki/SypoolEngine/)
   - Sypool Collateral Engine
   - Whitepaper
