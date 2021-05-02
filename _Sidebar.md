@@ -6,5 +6,5 @@
 
 - **Technical**
   - [Sypool Engine](https://github.com/syvita/sypool/wiki/Sypool-Engine/)
-  - Sypool Collateral Engine
-  - Whitepaper
+  - [Sypool Collateral Engine](https://github.com/syvita/sypool/wiki/Sypool-Collateral-Engine/)
+  - [Whitepaper]()
