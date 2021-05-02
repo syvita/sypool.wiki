@@ -1,10 +1,10 @@
 # Sypool
 
-- Use the pool
+- **Use the pool**
   - Use the UI
   - Use the Stacks Explorer
 
-- Technical
+- **Technical**
   - [Sypool Engine](https://github.com/syvita/sypool/wiki/Sypool-Engine/)
   - Sypool Collateral Engine
   - Whitepaper
